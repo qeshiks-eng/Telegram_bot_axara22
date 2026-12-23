@@ -1,0 +1,5 @@
+2099-01-01 10:00:00,000 - main - INFO - SYNTHETIC LOG: demonstration only; no real user activity
+2099-01-01 10:00:01,000 - database - INFO - SYNTHETIC: Lead -10001 saved. Consent: 0
+2099-01-01 10:00:02,000 - database - INFO - SYNTHETIC: Lead -10002 saved. Consent: 0
+2099-01-01 10:00:03,000 - database - INFO - SYNTHETIC: Lead -10003 saved. Consent: 0
+2099-01-01 10:00:04,000 - database - INFO - SYNTHETIC: Lead -10004 saved. Consent: 0

@@ -1,0 +1,4 @@
+﻿ID;User;Name;Phone;Email;Code;Expires;Campaign;Is Used;Used At;Mailing Consent
+-10001;synthetic_user_01;Тестовый пользователь 01;+70000000001;lead01@example.invalid;TEST-0001;2099-01-31 12:00:00;default;0;;0
+-10002;synthetic_user_02;Тестовый пользователь 02;+70000000002;lead02@example.invalid;TEST-0002;2099-01-31 12:00:00;default;1;2099-01-02 12:00:00;0
+-10003;synthetic_user_03;Тестовый пользователь 03;+70000000003;lead03@example.invalid;TEST-0003;2099-01-31 12:00:00;demo_a;0;;0
